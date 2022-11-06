@@ -14,6 +14,7 @@ Example: one custome has one address (diagram below)
 
 ### Parent table
 `@OneToOne(cascade = CascadeType.ALL)
+
 @JoinColumn(name = "[foreig key column name]", referencedColumnName = "reference column")`
 
 ### Child table
