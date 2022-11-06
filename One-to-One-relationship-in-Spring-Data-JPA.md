@@ -21,15 +21,15 @@ Example: one custome has one address (diagram below)
 @OneToOne(mappedBy = "[name of field relation in parent entity]")
 
 ## Step 3 - Quick explaination for Lazy fetich 
-FetchType.LAZY - fetch when needing
+FetchType.LAZY - get related data when needing
 
 ## Step 4 - Doing query for testing relation
 
-Query to get all Customers and their Address.
-examine findAll() method
+Query to get all Customers and their Address. - examine findAll()
 
-Query to get a Customer by customer Id and their Address.
-examine findById(Integer id) method
+Query to get a Customer by customer Id and their Address. - examine findById(Integer id)
+
+Insert a new custome and related address 
 
 
 
