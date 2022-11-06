@@ -19,7 +19,7 @@ Better way to design one-one relationship (shared primary key - customer_id) - g
 
 ## Step 1 - Create 2 Entities mapping with 2 tables independently
 
-## Step 2 - Create relation field for One-to-One mapping using foreig key in JPA
+## Step 2 - Create relation field for One-to-One mapping using foreign key in JPA
 
 ### Customer table
 `@OneToOne(mappedBy = "[field in Address table]", cascade = CascadeType.ALL)
