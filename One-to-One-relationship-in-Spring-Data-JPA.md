@@ -1,1 +1,30 @@
-test
+## Intro
+In this page, I will show you how to implement one-to-one mapping (Demo with Product and ProductDetail table) and some simple query for 2 tables.
+
+## What is One-to-One relationship
+"one record in a table is associated with one and only one record in another table"
+
+Example: one custome has one address (diagram below)
+
+![image](https://user-images.githubusercontent.com/6938931/200149980-ded68353-f2b9-4714-8b58-8943c691344c.png)
+
+## Step 1 - Create 2 Entities mapping with 2 tables independently
+
+## Step 2 - Create relation field for One-to-One mapping using foreig key in JPA
+
+### Parent table
+`@OneToOne(cascade = CascadeType.ALL)
+@JoinColumn(name = "[foreig key column name]", referencedColumnName = "reference column")`
+
+### Child table
+@OneToOne(mappedBy = "[name of field relation in parent entity]")
+
+## Step 3 - Doing query for testing relation
+
+
+
+
+
+
+
+
