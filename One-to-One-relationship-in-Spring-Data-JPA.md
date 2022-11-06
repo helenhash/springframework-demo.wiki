@@ -1,6 +1,10 @@
 ## Intro
 In this page, I will show you how to implement one-to-one mapping (Demo with Customer and Address table) and some simple query for 2 tables.
 
+**Reference **
+https://openjpa.apache.org/builds/2.4.0/apache-openjpa/docs/jpa_overview_meta_field.html#jpa_overview_meta_onetoone
+https://openjpa.apache.org/builds/2.4.0/apache-openjpa/docs/jpa_overview_meta_field.html#jpa_overview_meta_cascade
+
 ## What is One-to-One relationship
 "one record in a table is associated with one and only one record in another table"
 
