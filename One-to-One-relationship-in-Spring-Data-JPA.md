@@ -24,7 +24,11 @@ Example: one custome has one address (diagram below)
 FetchType.LAZY - fetch when needing
 
 ## Step 4 - Doing query for testing relation
+
+Query to get all Customers and their Address.
 examine findAll() method
+
+Query to get a Customer by customer Id and their Address.
 examine findById(Integer id) method
 
 
