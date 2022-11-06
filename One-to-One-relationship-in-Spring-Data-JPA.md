@@ -1,5 +1,5 @@
 ## Intro
-In this page, I will show you how to implement one-to-one mapping (Demo with Product and ProductDetail table) and some simple query for 2 tables.
+In this page, I will show you how to implement one-to-one mapping (Demo with Customer and Address table) and some simple query for 2 tables.
 
 ## What is One-to-One relationship
 "one record in a table is associated with one and only one record in another table"
