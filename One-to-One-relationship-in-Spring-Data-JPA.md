@@ -6,7 +6,7 @@ In this page, I will show you how to implement one-to-one mapping (Demo with Cus
 
 Example: one custome has one address (diagram below)
 
-![image](https://user-images.githubusercontent.com/6938931/200149980-ded68353-f2b9-4714-8b58-8943c691344c.png)
+![image](https://user-images.githubusercontent.com/6938931/200153045-c7519374-4d5b-4ec4-8fad-c3a797ec0b5e.png)
 
 ## Step 1 - Create 2 Entities mapping with 2 tables independently
 
