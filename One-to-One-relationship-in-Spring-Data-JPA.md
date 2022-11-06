@@ -33,7 +33,7 @@ Better way to design one-one relationship (shared primary key - customer_id) - g
  
  @JoinColumn(name = "[share primary key]")`
 
-## Step 3 - Quick explaination for Lazy fetich 
+## Step 3 - Quick explanation for Lazy fetch type 
 FetchType.LAZY - get related data when needing
 
 ## Step 4 - Doing query for testing relation
