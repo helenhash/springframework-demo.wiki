@@ -20,7 +20,12 @@ Example: one custome has one address (diagram below)
 ### Child table
 @OneToOne(mappedBy = "[name of field relation in parent entity]")
 
-## Step 3 - Doing query for testing relation
+## Step 3 - Quick explaination for Lazy fetich 
+FetchType.LAZY - fetch when needing
+
+## Step 4 - Doing query for testing relation
+examine findAll() method
+examine findById(Integer id) method
 
 
 
