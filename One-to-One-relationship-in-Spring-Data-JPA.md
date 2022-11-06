@@ -8,17 +8,25 @@ Example: one custome has one address (diagram below)
 
 ![image](https://user-images.githubusercontent.com/6938931/200153045-c7519374-4d5b-4ec4-8fad-c3a797ec0b5e.png)
 
+Better way to design one-one relationship (shared primary key - customer_id)
+
+![image](https://user-images.githubusercontent.com/6938931/200154234-9772e99e-9036-4cc2-bd9d-3cfe76f2b351.png)
+
 ## Step 1 - Create 2 Entities mapping with 2 tables independently
 
 ## Step 2 - Create relation field for One-to-One mapping using foreig key in JPA
 
-### Parent table
-`@OneToOne(cascade = CascadeType.ALL)
+### Customer table
+`@OneToOne(mappedBy = "[field in Address table]", cascade = CascadeType.ALL)
+ 
+ @PrimaryKeyJoinColumn`
 
-@JoinColumn(name = "[foreig key column name]", referencedColumnName = "reference column")`
-
-### Child table
-@OneToOne(mappedBy = "[name of field relation in parent entity]")
+### Address table
+`@OneToOne
+ 
+ @MapsId
+ 
+ @JoinColumn(name = "[share primary key]")`
 
 ## Step 3 - Quick explaination for Lazy fetich 
 FetchType.LAZY - get related data when needing
