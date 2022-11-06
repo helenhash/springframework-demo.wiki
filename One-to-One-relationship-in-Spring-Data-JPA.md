@@ -8,7 +8,7 @@ Example: one custome has one address (diagram below)
 
 ![image](https://user-images.githubusercontent.com/6938931/200153045-c7519374-4d5b-4ec4-8fad-c3a797ec0b5e.png)
 
-Better way to design one-one relationship (shared primary key - customer_id)
+Better way to design one-one relationship (shared primary key - customer_id) - go for this way in _step 2_
 
 ![image](https://user-images.githubusercontent.com/6938931/200154234-9772e99e-9036-4cc2-bd9d-3cfe76f2b351.png)
 
