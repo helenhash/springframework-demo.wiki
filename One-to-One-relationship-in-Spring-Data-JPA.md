@@ -40,8 +40,6 @@ FetchType.LAZY - get related data when needing
 
 Query to get all Customers and their Address. - examine findAll()
 
-Query to get a Customer by customer Id and their Address. - examine findById(Integer id)
-
 Insert a new customer and related address 
 
 
