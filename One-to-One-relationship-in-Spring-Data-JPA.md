@@ -44,7 +44,8 @@ Insert a new customer and related address
 
 Note: We can check query from JPA with below config
 
-spring.jpa.properties.hibernate.format_sql=true
+`spring.jpa.show-sql=true`
+`spring.jpa.properties.hibernate.format_sql=true`
 
 
 
