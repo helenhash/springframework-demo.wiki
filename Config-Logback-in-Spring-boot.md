@@ -52,9 +52,9 @@ logging.pattern.console=%d{dd-MM-yyyy HH:mm:ss.SSS} %magenta([%thread]) %highlig
 If you want to log messages of classes at a different level to the root level, then you can define your own logger for the class. 
 
 ```
-com.helen.demo.service.CustomerService=debug
+logging.level.com.helen.demo.service.CustomerServiceImpl=debug
 
-com.helen.demo.service=debug
+logging.level.com.helen.demo.service=debug
 ```
 
 ### Adding logging to one of the springframework packages
