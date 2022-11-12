@@ -75,6 +75,15 @@ This one will save all log into single file, but this file will be larger and la
 RollingFileAppender will save the logs to different files depending on their rolling policy. 
 
 ```
+logging.file.name=mylog.log
 logging.pattern.rolling-file-name=MyApp-%d{yyyy-MM-dd}.%i.log
 ```
+File name format will be
 
+`
+mylog.log
+
+mylog-2022-06-29.0.log
+
+mylog-2022-06-28.0.log
+`
