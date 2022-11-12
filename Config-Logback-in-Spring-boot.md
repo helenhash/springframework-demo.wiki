@@ -82,8 +82,6 @@ File name format will be
 
 ```
 mylog.log
-
 mylog-2022-06-29.0.log
-
 mylog-2022-06-28.0.log
 ```
