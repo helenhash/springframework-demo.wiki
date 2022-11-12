@@ -67,7 +67,7 @@ logging.level.com.helen.demo.service=debug
 
 We can log message for spring framework package
 
-Ex: org.springframework.boot
+Ex: org.hibernate.SQL
 
 
 ### Logging file
