@@ -18,3 +18,5 @@ logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
 "The TRACE log level captures all the details about the behavior of the application. This log level is used in situations where you need to see what happened in your application or what happened in the third-party libraries used. " 
 
 https://www.section.io/engineering-education/how-to-choose-levels-of-logging
+
+## Demo 
