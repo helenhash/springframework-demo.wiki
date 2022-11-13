@@ -14,11 +14,8 @@ https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-starter-
 
 ```xml
 <dependency>
-
     <groupId>org.springframework.boot</groupId>
-
     <artifactId>spring-boot-starter-logging</artifactId>
-
  </dependency>
 ```
 ## Some basic logging config 
