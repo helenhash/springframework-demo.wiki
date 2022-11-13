@@ -1,6 +1,10 @@
 ## Intro
 In this page, I will show you how to implement one-to-one mapping (Demo with Customer and Address table) and some simple query for 2 tables.
 
+**Source**
+
+https://github.com/giaule91/spring-boot-demo/tree/main/jpa-one-one
+
 **Reference**
 
 https://openjpa.apache.org/builds/2.4.0/apache-openjpa/docs/jpa_overview_meta_field.html#jpa_overview_meta_onetoone
