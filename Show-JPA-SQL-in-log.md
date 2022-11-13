@@ -2,7 +2,7 @@
 Sometimes, we need to show generated query in JPA to help us can debug the issues. I will figure out the configuration below.
 
 ## Spring boot config
-``
+```
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
 ```
