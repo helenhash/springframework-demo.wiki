@@ -7,7 +7,7 @@ spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
 ```
 
-## Using Log
+## Using Log (logback)
 
 https://github.com/giaule91/spring-boot-demo/wiki/Config-Logback-in-Spring-boot
 
