@@ -19,7 +19,7 @@ https://openjpa.apache.org/builds/2.4.0/apache-openjpa/docs/jpa_overview_meta_fi
 
 For instance, each customer has one or more order(s) (diagram below)
 
-![image](https://user-images.githubusercontent.com/6938931/202862161-e1f2d951-8a5d-4aa2-8289-5bfa55015c45.png)
+![image](https://user-images.githubusercontent.com/6938931/202862223-e18ed295-e96a-41a5-bb46-3c1fb00cbd73.png)
 
 ## Step 1 - Create 2 Entities mapping with 2 tables independently
 
