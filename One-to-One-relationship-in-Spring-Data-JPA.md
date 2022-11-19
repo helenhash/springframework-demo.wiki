@@ -30,16 +30,16 @@ Better way to design one-one relationship (shared primary key - customer_id) - g
 ## Step 2 - Create relation field for One-to-One mapping using foreign key in JPA
 
 ### Customer table
-`@OneToOne(mappedBy = "[field in Address table]", cascade = CascadeType.ALL)`
- 
- `@PrimaryKeyJoinColumn`
-
+```
+@OneToOne(mappedBy = "[field in Address table]", cascade = CascadeType.ALL)`
+@PrimaryKeyJoinColumn
+```
 ### Address table
-`@OneToOne`
- 
- `@MapsId`
- 
- `@JoinColumn(name = "[share primary key]")`
+```
+@OneToOne` 
+@MapsId
+@JoinColumn(name = "[share primary key]")
+```
 
 ## Step 3 - Quick explanation for Lazy fetch type 
 FetchType.LAZY - get related data when needing
