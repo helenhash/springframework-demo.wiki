@@ -35,7 +35,7 @@ Order
 private Set<Order> orders;
 ```
 
-### Address table
+### Order table
 
 ```
 @ManyToOne
