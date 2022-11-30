@@ -39,8 +39,12 @@ definitions
 
 ## Swagger with Spring 
 
-springfox
-**springdoc-openapi**
+1.springfox
+2.**springdoc-openapi**
+
+Pre:
+
+Spring boot Project with REST Controller
 
 ### Basic Configuration
 Automatically generates documentation in JSON/YAML and HTML format APIs. 
@@ -55,7 +59,9 @@ Automatically generates documentation in JSON/YAML and HTML format APIs.
 
 Documentation will be available in HTML format, using the official [swagger-ui jars](https://github.com/swagger-api/swagger-ui.git)
 
-The Swagger UI page will then be available at http://server:port/context-path/swagger-ui.html and the OpenAPI description will be available at the following url for json format: http://server:port/context-path/v3/api-docs
+The Swagger UI page will then be available at http://server:port/context-path/swagger-ui.html.
+
+OpenAPI description will be available at the following url for json format: http://server:port/context-path/v3/api-docs
 
 ### Custom swagger link
 
