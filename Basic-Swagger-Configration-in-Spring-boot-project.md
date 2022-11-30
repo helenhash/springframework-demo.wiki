@@ -16,9 +16,6 @@ https://swagger.io/
 
 Swagger UI is a collection of HTML, JavaScript, and CSS assets that dynamically generate beautiful documentation from a Swagger-compliant API.
 
-Top-down approach: design API before coding
-Bottom-up approach: Documentation From Your API Design
-
 https://petstore.swagger.io/
 
 ## Swagger Structure
@@ -36,6 +33,14 @@ Paths
 securityDefinitions
 
 definitions
+
+**2 approaches **
+
+Top-down approach: design API before coding
+
+https://swagger.io/tools/swagger-editor/
+
+Bottom-up approach: Documentation From Your API Design
 
 ## Swagger with Spring 
 
