@@ -96,6 +96,7 @@ https://springdoc.org/#swagger-ui-properties
   }
 ```
 
+https://springdoc.org/index.html#faq
 
 
 
