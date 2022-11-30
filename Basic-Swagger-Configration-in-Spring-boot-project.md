@@ -34,7 +34,7 @@ securityDefinitions
 
 definitions
 
-**2 approaches **
+**approaches**
 
 Top-down approach: design API before coding
 
