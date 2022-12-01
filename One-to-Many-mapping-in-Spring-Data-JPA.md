@@ -14,7 +14,7 @@ cd jpa-one-one
 https://openjpa.apache.org/builds/2.4.0/apache-openjpa/docs/jpa_overview_meta_field.html#jpa_overview_meta_mappedby
 https://openjpa.apache.org/builds/2.4.0/apache-openjpa/docs/jpa_overview_meta_field.html#jpa_overview_meta_cascade
 
-## What is One-to-One relationship
+## What is One-to-Many relationship
 "one record in a table can be associated with one or more records in another table"
 
 For instance, each customer has one or more order(s) (diagram below)
@@ -45,8 +45,10 @@ private Customer customer;
 
 @JoinColumn annotation references the mapped column.
 
-## Step 3 - Quick explanation for Lazy fetch type 
+## Step 3 - Quick explanation for Lazy/Eager fetch type 
 FetchType.LAZY - get related data when needing
+
+FetchType.EAGER - fetch fully at the time their parent is fetched
 
 ## Step 4 - Doing query for testing relation
 
