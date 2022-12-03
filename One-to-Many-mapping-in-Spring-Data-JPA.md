@@ -24,6 +24,7 @@ For instance, each customer has one or more order(s) (diagram below)
 ## Step 1 - Create 2 Entities mapping with 2 tables independently
 
 Customer
+
 Order
 
 ## Step 2 - Create relation field for One-to-Many mapping using foreign key in JPA
