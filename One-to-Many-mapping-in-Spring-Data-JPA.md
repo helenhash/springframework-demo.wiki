@@ -62,3 +62,15 @@ Note: We can check query from JPA with below config
 `spring.jpa.show-sql=true`
 
 `spring.jpa.properties.hibernate.format_sql=true`
+
+Note
+
+Issue: InvalidDefinitionException: No serializer found for class org.hibernate.proxy.pojo.bytebuddy.ByteBuddyInterceptor 
+hibernateLazyInitializer
+
+- Add below property to application.properties file
+spring.jackson.serialization.fail-on-empty-beans=false
+- Better solution
+Use view object to return to client instead of using entity.
+
+
