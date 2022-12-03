@@ -63,7 +63,7 @@ Note: We can check query from JPA with below config
 
 `spring.jpa.properties.hibernate.format_sql=true`
 
-Note
+**Note**
 
 Issue: InvalidDefinitionException: No serializer found for class org.hibernate.proxy.pojo.bytebuddy.ByteBuddyInterceptor 
 hibernateLazyInitializer
