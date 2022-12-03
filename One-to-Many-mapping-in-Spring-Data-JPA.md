@@ -69,8 +69,12 @@ Issue: InvalidDefinitionException: No serializer found for class org.hibernate.p
 hibernateLazyInitializer
 
 - Add below property to application.properties file
+
+```
 spring.jackson.serialization.fail-on-empty-beans=false
+```
 - Better solution
+
 Use view object to return to client instead of using entity.
 
 
