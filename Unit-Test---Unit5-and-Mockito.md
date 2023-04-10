@@ -46,11 +46,3 @@ The main purpose of using the Mockito framework is to simplify the development o
 
 https://www.baeldung.com/mockito-spy
 
-## Springboot with JUnit5 and Mockito
-
-### Config
-
-https://www.baeldung.com/mockito-junit-5-extension
-https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockito-junit-example/
-
-
