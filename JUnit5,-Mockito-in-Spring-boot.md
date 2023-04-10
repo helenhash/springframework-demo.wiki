@@ -61,12 +61,40 @@ The @SpringBootTest annotation tells Spring Boot to look for a main configuratio
   locations = "classpath:application-integrationtest.properties")
 ```
 
+--> Integration Tests
+
+### @TestConfiguration
+
+It allows us to define additional beans or override existing beans in the Spring application context to add specialized configurations for testing.
+
+Cách này sử dụng @TestConfiguration     * Nó chỉ tạo ra Bean trong Context test này mà thôi     * Tiết kiệm thời gian hơn khi sử dụng @SpringBootTest (vì phải load hết Bean lên mà không dùng đến) 
+
 ### @MockBean
 
 we don't need to know or care about how the persistence layer is implemented. 
 
 bypass the call to the actual Repo
 
+```
+@MockBean
+TodoRepository todoRepository;
+```
 
+### SpringRunner
 
+Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích hợp Spring + JUnit.
 
+Để test trong Spring, trong mọi class Test chúng ta sẽ thêm @RunWith(SpringRunner.class) lên đầu Class Test đó.
+
+### @WebMvcTest
+Spring Boot hỗ trợ test Controller mà không cần khởi động Tomcat Server bằng annotation @WebMvcTest.
+
+Tất nhiên là nếu không khởi động Server, thì phải có một phương thức khác giả lập, vâng, lại là Mock.
+
+### @ExtendWith
+
+https://www.concretepage.com/spring-5/extendwith-springextension-spring-test
+
+https://junit.org/junit5/docs/current/user-guide/#extensions
+
+https://www.baeldung.com/mockito-junit-5-extension
