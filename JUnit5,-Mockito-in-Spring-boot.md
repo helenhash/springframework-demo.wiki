@@ -28,6 +28,8 @@ https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockito-junit-example
 exclude junit4 from spring-boot-starter-test, and include the JUnit 5 jupiter
 Mockito is also include in spring boot test starter
 
+![image](https://user-images.githubusercontent.com/6938931/231184122-b4d289ab-6603-40b9-8b6d-a30914ff2880.png)
+
 Starting with Spring Boot 2.4, JUnit 5’s vintage engine has been removed from spring-boot-starter-test.
 
 ```
@@ -92,6 +94,8 @@ https://junit.org/junit5/docs/current/user-guide/#extensions
 
 https://www.baeldung.com/mockito-junit-5-extension
 
+The purpose of Junit 5 extensions is to extend the behavior of test classes or methods
+
 #### SpringRunner (JUnit4)
 
 Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích hợp Spring + JUnit.
@@ -106,4 +110,12 @@ Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích 
 ```
 @ContextConfiguration loads an ApplicationContext for Spring integration test. 
 
+@MockBean is a Spring test framework annotation and used along with @ExtendWith(SpringExtension.class)
+
 https://stackoverflow.com/questions/61433806/junit-5-with-spring-boot-when-to-use-extendwith-spring-or-mockito
+
+#### MockitoExtension
+
+### @Mock 
+### @InjectMocks
+@Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
