@@ -92,7 +92,7 @@ https://junit.org/junit5/docs/current/user-guide/#extensions
 
 https://www.baeldung.com/mockito-junit-5-extension
 
-#### SpringRunner
+#### SpringRunner (JUnit4)
 
 Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích hợp Spring + JUnit.
 
