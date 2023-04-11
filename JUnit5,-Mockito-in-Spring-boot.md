@@ -62,7 +62,7 @@ The @SpringBootTest annotation tells Spring Boot to look for a main configuratio
 @TestPropertySource(
   locations = "classpath:application-integrationtest.properties")
 ```
-
+This annotation is used to load complete application context for end to end integration testing
 --> Integration Tests
 
 ### @TestConfiguration
@@ -102,6 +102,9 @@ Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích 
 
 Để test trong Spring, trong mọi class Test chúng ta sẽ thêm @RunWith(SpringRunner.class) lên đầu Class Test đó.
 
+You need this annotation to just enable spring boot features like @Autowire, @MockBean etc.. during junit testing
+is used to provide a bridge between Spring Boot test features and JUnit. Whenever we are using any Spring Boot testing features in our JUnit tests, this annotation will be required.
+
 #### SpringExtension
 
 ```
@@ -119,3 +122,4 @@ https://stackoverflow.com/questions/61433806/junit-5-with-spring-boot-when-to-us
 ### @Mock 
 ### @InjectMocks
 @Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
+https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
