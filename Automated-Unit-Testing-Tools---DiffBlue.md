@@ -29,6 +29,12 @@ Required: Intelij 2022.2, 2020.3
 
 ## Coverage
 
+![image](https://user-images.githubusercontent.com/6938931/231197064-ac0ca59f-fa55-4d24-a3b3-a132d14171cb.png)
+
+### Report
+
+![image](https://user-images.githubusercontent.com/6938931/231197297-ce52c03d-ddef-4739-a10f-a2c09bfe8808.png)
+
 
 
 
