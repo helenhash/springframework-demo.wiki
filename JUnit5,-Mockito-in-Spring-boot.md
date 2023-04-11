@@ -79,13 +79,6 @@ bypass the call to the actual Repo
 @MockBean
 TodoRepository todoRepository;
 ```
-
-### SpringRunner
-
-Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích hợp Spring + JUnit.
-
-Để test trong Spring, trong mọi class Test chúng ta sẽ thêm @RunWith(SpringRunner.class) lên đầu Class Test đó.
-
 ### @WebMvcTest
 Spring Boot hỗ trợ test Controller mà không cần khởi động Tomcat Server bằng annotation @WebMvcTest.
 
@@ -98,3 +91,19 @@ https://www.concretepage.com/spring-5/extendwith-springextension-spring-test
 https://junit.org/junit5/docs/current/user-guide/#extensions
 
 https://www.baeldung.com/mockito-junit-5-extension
+
+#### SpringRunner
+
+Spring Boot đã thiết kế ra lớp SpringRunner, sẽ giúp chúng ta tích hợp Spring + JUnit.
+
+Để test trong Spring, trong mọi class Test chúng ta sẽ thêm @RunWith(SpringRunner.class) lên đầu Class Test đó.
+
+#### SpringExtension
+
+```
+@ExtendWith(SpringExtension.class)
+@ContextConfiguration(classes = AppConfig.class)
+```
+@ContextConfiguration loads an ApplicationContext for Spring integration test. 
+
+https://stackoverflow.com/questions/61433806/junit-5-with-spring-boot-when-to-use-extendwith-spring-or-mockito
