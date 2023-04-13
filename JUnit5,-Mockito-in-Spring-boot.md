@@ -107,14 +107,6 @@ is used to provide a bridge between Spring Boot test features and JUnit. Wheneve
 
 https://stackoverflow.com/questions/61433806/junit-5-with-spring-boot-when-to-use-extendwith-spring-or-mockito
 
-#### MockitoExtension
-
-#### @Mock 
-
-#### @InjectMocks
-@Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
-https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
-
 #### @MockBean
 
 we don't need to know or care about how the persistence layer is implemented. 
@@ -125,4 +117,14 @@ bypass the call to the actual Repo
 @MockBean
 TodoRepository todoRepository;
 ```
+
+#### MockitoExtension
+
+#### @Mock 
+
+#### @InjectMocks
+@Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
+https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
+
+
 
