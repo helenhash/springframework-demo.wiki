@@ -126,5 +126,7 @@ TodoRepository todoRepository;
 @Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
 https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
 
+## Spy && Spy Bean
 
-
+https://www.baeldung.com/mockito-spy
+https://springframework.guru/mockito-mock-vs-spy-in-spring-boot-tests/
