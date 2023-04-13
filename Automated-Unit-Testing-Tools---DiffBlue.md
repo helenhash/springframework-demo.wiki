@@ -19,7 +19,7 @@ It’s not a replacement for unit tests but an addition that could complement th
 
 https://www.diffblue.com/pricing/
 
-## Install Community Edition
+## Install Plugin
 
 Required: Intelij 2022.2, 2020.3
 
