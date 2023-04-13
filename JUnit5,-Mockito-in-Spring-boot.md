@@ -71,16 +71,6 @@ It allows us to define additional beans or override existing beans in the Spring
 
 Cách này sử dụng @TestConfiguration     * Nó chỉ tạo ra Bean trong Context test này mà thôi     * Tiết kiệm thời gian hơn khi sử dụng @SpringBootTest (vì phải load hết Bean lên mà không dùng đến) 
 
-### @MockBean
-
-we don't need to know or care about how the persistence layer is implemented. 
-
-bypass the call to the actual Repo
-
-```
-@MockBean
-TodoRepository todoRepository;
-```
 ### @WebMvcTest
 Spring Boot hỗ trợ test Controller mà không cần khởi động Tomcat Server bằng annotation @WebMvcTest.
 
@@ -119,7 +109,20 @@ https://stackoverflow.com/questions/61433806/junit-5-with-spring-boot-when-to-us
 
 #### MockitoExtension
 
-### @Mock 
-### @InjectMocks
+#### @Mock 
+
+#### @InjectMocks
 @Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
 https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
+
+#### @MockBean
+
+we don't need to know or care about how the persistence layer is implemented. 
+
+bypass the call to the actual Repo
+
+```
+@MockBean
+TodoRepository todoRepository;
+```
+
