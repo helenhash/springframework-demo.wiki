@@ -1,7 +1,6 @@
 ## Config
 
-https://www.baeldung.com/mockito-junit-5-extension
-https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockito-junit-example/
+For previous Spring boot version,
 
 ```
  <!-- exclude junit 4 -->
@@ -30,21 +29,13 @@ Mockito is also include in spring boot test starter
 
 ![image](https://user-images.githubusercontent.com/6938931/231184122-b4d289ab-6603-40b9-8b6d-a30914ff2880.png)
 
-Starting with Spring Boot 2.4, JUnit 5’s vintage engine has been removed from spring-boot-starter-test.
+https://www.baeldung.com/mockito-junit-5-extension
 
-```
-<dependency>
-    <groupId>org.junit.vintage</groupId>
-    <artifactId>junit-vintage-engine</artifactId>
-    <scope>test</scope>
-    <exclusions>
-        <exclusion>
-            <groupId>org.hamcrest</groupId>
-            <artifactId>hamcrest-core</artifactId>
-        </exclusion>
-    </exclusions>
-</dependency>
-```
+For new Spring boot version, The spring-boot-starter-test dependency transitively imports JUnit 5 and Mockito. So we only need to include this dependency.
+
+https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockito-junit-example/
+
+Starting with Spring Boot 2.4, JUnit 5’s vintage engine has been removed from spring-boot-starter-test.
 
 ## Annotations
 
