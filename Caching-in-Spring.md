@@ -1,0 +1,72 @@
+https://spring.io/guides/gs/caching/
+
+## What
+"Cached data typically includes multimedia such as images, files, and scripts, which are automatically stored on a device the first time a user opens an application or visits a website."
+
+a cache is a way to store the most used data of your application to increase the performance of your application
+
+Without caching, every time a request is received by the backend, a query is sent to the database system for information, and the returned data is processed to construct a response. This may lead to performance issues as the entire process can be rather costly, especially for queries on larger studies. With caching turned on, query responses can be taken directly from the cache if they have already been constructed. They would only be constructed for the initial query.
+
+### Type
+CDN Caching
+Database Caching
+In-Memory Caching
+Web server Caching
+
+## Caching in Spring
+
+Spring boot provides a Cache Abstraction API that allow us to use different cache providers to cache objects.
+
+how we can practically improve the performance of these calls through smart cache management.
+
+### Lib
+
+```
+<dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-context</artifactId>
+    <version>5.3.3</version>
+</dependency>
+```
+
+Howerver, if we use Spring boot, we just add -starter-cache
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-cache</artifactId>
+    <version>2.4.0</version>
+</dependency>
+```
+
+### Steps
+#### Enable caching
+
+@EnableCaching
+
+#### Register CacheManager
+
+```
+@Configuration
+@EnableCaching
+public class CachingConfig {
+
+    @Bean
+    public CacheManager cacheManager() {
+        SimpleCacheManager cacheManager = new SimpleCacheManager();
+        cacheManager.setCaches(Arrays.asList(
+          new ConcurrentMapCache("directory"), 
+          new ConcurrentMapCache("addresses")));
+        return cacheManager;
+    }
+}
+```
+
+### Annotation Using
+
+@Cacheable
+@CacheEvict 
+@CachePut
+@Caching
+@CacheConfig
+
+
