@@ -13,13 +13,19 @@ Without caching, every time a request is received by the backend, a query is sen
 
 Cache Aside
 
+
+![image](https://github.com/helenhash/springframework-demo/assets/6938931/0662e280-8a3b-4339-9e50-ed70cb59d775)
+
+Write Through
+
+![image](https://github.com/helenhash/springframework-demo/assets/6938931/f214fcad-61e8-4efa-b8bb-2d15525ba07b)
+
 Read Through
 
 Write Through
 
 Write Back
 
-![image](https://github.com/helenhash/springframework-demo/assets/6938931/0662e280-8a3b-4339-9e50-ed70cb59d775)
 
 ### Type
 CDN Caching
@@ -56,6 +62,7 @@ Howerver, if we use Spring boot, we just add -starter-cache
 #### Enable caching
 
 @EnableCaching
+Annotation @EnableCaching là bắt buộc, nó sử dụng để spring context có thể tìm được các annotation @Cacheable, @CacheEvict, @CachePut
 
 #### Register CacheManager
 
