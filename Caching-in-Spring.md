@@ -26,6 +26,7 @@ Write Through
 
 Write Back
 
+https://docs.redis.com/latest/modules/redisgears/jvm/recipes/write-behind/?fbclid=IwAR3UkPyOslGLf-Kw6G_hA43S40x81iIZfLJen9SngE0cygec2I7FuSsPpJ4
 
 ### Type
 CDN Caching
