@@ -9,7 +9,8 @@ A cache is a way to store the most used data of your application to increase the
 
 Without caching, every time a request is received by the backend, a query is sent to the database system for information, and the returned data is processed to construct a response. This may lead to performance issues as the entire process can be rather costly, especially for queries on larger studies. With caching turned on, query responses can be taken directly from the cache if they have already been constructed. They would only be constructed for the initial query.
 
-### Behind the scence
+### Caching Strategies
+
 Cache Aside
 
 Read Through
