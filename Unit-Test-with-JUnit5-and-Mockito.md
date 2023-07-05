@@ -2,11 +2,11 @@
 
 "A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system."
 
+test-driven development
+
 ## JUnit
 
 JUnit is a unit testing framework for Java programming language.
-
-test-driven development
 
 ## JUnit5
 
@@ -35,8 +35,14 @@ JUnit Vintage supports running tests based on JUnit 3 and JUnit 4 on the JUnit 5
 
 ### Annotation
 
-@BeforeAll and @BeforeEach
-@AfterEach and @AfterAll
+@BeforeAll
+
+@BeforeEach
+
+@AfterEach
+
+@AfterAll
+
 org.junit.jupiter.api.Assertions
 
 ## Mockito
