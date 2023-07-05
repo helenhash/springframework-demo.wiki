@@ -55,12 +55,28 @@ Some useful annotations:
 
 ## Mockito
 
-Mockito is a mocking framework, JAVA-based library that is used for effective unit testing of JAVA applications
 https://github.com/mockito/mockito
 
+Mockito is a mocking framework, JAVA-based library that is used for effective unit testing of JAVA applications
 The main purpose of using the Mockito framework is to simplify the development of a test by mocking external dependencies and use them in the test code.
 
-### Method
+### Mock
 
-https://www.baeldung.com/mockito-spy
+A mock object is a dummy implementation for an interface or a class. It allows to define the output of certain method calls.
+
+@Mock is used for mock creation. - Mock dependencies for the class under test
+Excute test
+Assert
+
+Ex: ...
+
+### Spy
+
+Mockito.spy() to spy on a real object.
+
+### Difference between Mock and Spy.
+
+Spy: refer to real object
+
+Mock: create mock object  
 
