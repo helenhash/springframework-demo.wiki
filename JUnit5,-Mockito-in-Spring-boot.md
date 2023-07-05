@@ -31,6 +31,13 @@ https://www.baeldung.com/mockito-junit-5-extension
 
 For newer Spring boot version, The spring-boot-starter-test dependency transitively imports JUnit 5 and Mockito. So we only need to include this dependency.
 
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-test</artifactId>
+    <scope>test</scope>
+</dependency>
+```
 ![image](https://github.com/helenhash/springframework-demo/assets/6938931/46ee850d-edf9-4d13-80f5-c201c8550571)
 
 https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockito-junit-example/
