@@ -33,17 +33,25 @@ JUnit Vintage supports running tests based on JUnit 3 and JUnit 4 on the JUnit 5
 
 ![image](https://user-images.githubusercontent.com/6938931/230780906-b63c11cc-6918-4faf-b7e1-b69215c0c426.png)
 
-### Annotation
+### A Test Class
 
-@BeforeAll
+* Setup data for testing (@BeforeAll, @BeforeEach)
+* Define a test case (using @Test)
+* Assertions: compare the output with expectation
 
-@BeforeEach
+Some useful annotations:
 
-@AfterEach
+`@Test`: mark as a test case
 
-@AfterAll
+`@BeforeAll`: the annotated method should be executed before all the @Test
 
-org.junit.jupiter.api.Assertions
+`@BeforeEach`: the annotated method should be executed before each @Test method
+
+`@AfterEach`
+
+`@AfterAll`
+
+`org.junit.jupiter.api.Assertions`
 
 ## Mockito
 
