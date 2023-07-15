@@ -63,12 +63,6 @@ The @SpringBootTest annotation tells Spring Boot to look for a main configuratio
 This annotation is used to load complete application context for end to end integration testing
 --> Integration Tests
 
-### @TestConfiguration
-
-It allows us to define additional beans or override existing beans in the Spring application context to add specialized configurations for testing.
-
-Cách này sử dụng @TestConfiguration     * Nó chỉ tạo ra Bean trong Context test này mà thôi     * Tiết kiệm thời gian hơn khi sử dụng @SpringBootTest (vì phải load hết Bean lên mà không dùng đến) 
-
 ### @WebMvcTest
 Spring Boot hỗ trợ test Controller mà không cần khởi động Tomcat Server bằng annotation @WebMvcTest.
 
