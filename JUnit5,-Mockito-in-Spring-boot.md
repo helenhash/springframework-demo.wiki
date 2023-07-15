@@ -66,7 +66,7 @@ This annotation is used to load complete application context for end to end inte
 ### @WebMvcTest
 Spring Boot hỗ trợ test Controller mà không cần khởi động Tomcat Server bằng annotation @WebMvcTest.
 
-Tất nhiên là nếu không khởi động Server, thì phải có một phương thức khác giả lập, vâng, lại là Mock.
+Tất nhiên là nếu không khởi động Server, thì phải có một phương thức khác giả lập =>  Mock.
 
 ### @ExtendWith
 
