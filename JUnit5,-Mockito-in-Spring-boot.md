@@ -140,3 +140,5 @@ Some useful annotations:
 @AfterAll
 
 org.junit.jupiter.api.Assertions
+
+https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
