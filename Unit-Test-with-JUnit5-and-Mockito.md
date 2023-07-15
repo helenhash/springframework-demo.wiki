@@ -4,8 +4,6 @@
 
 If done correctly, unit tests can detect early flaws in code which may be more difficult to find in later testing stages.
 
-test-driven development
-
 ## JUnit
 
 JUnit is a unit testing framework for Java programming language.
