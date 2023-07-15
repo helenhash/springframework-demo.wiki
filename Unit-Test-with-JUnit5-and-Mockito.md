@@ -2,6 +2,8 @@
 
 "A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system."
 
+If done correctly, unit tests can detect early flaws in code which may be more difficult to find in later testing stages.
+
 test-driven development
 
 ## JUnit
