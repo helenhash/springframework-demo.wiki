@@ -122,7 +122,21 @@ https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
 
 Observation: I expect that a test with @ExtendWith(SpringExtension.class) faster than the same test with @SpringBootTest
 
-## Spy && Spy Bean
+### Setup a class test demo
 
-https://www.baeldung.com/mockito-spy
-https://springframework.guru/mockito-mock-vs-spy-in-spring-boot-tests/
+Setup data for testing (@BeforeAll, @BeforeEach)
+Define a test case (using @Test)
+Assertions: compare the output with expectation
+Some useful annotations:
+
+@Test: mark as a test case
+
+@BeforeAll: the annotated method should be executed before all the @Test
+
+@BeforeEach: the annotated method should be executed before each @Test method
+
+@AfterEach
+
+@AfterAll
+
+org.junit.jupiter.api.Assertions
