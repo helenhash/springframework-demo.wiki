@@ -79,10 +79,11 @@ https://www.baeldung.com/mockito-junit-5-extension
 The purpose of Junit 5 extensions is to extend the behavior of test classes or methods
 
 #### SpringExtension
-
+"SpringExtension integrates the Spring TestContext Framework into JUnit 5's Jupiter programming model."
+The SpringExtension acts as a glue between JUnit Jupiter and Spring Test
 ```
 @ExtendWith(SpringExtension.class)
-@ContextConfiguration(classes = AppConfig.class)
+@ContextConfiguration(classes = YourClass.class)
 ```
 @ContextConfiguration loads an ApplicationContext for Spring integration test. 
 
@@ -103,11 +104,23 @@ TodoRepository todoRepository;
 
 #### MockitoExtension
 
+Allows you to use the Mockito framework to create and inject mocked objects into your JUnit 5 test classes.
+
 #### @Mock 
 
 #### @InjectMocks
 @Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created. Save this answer. 
 https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
+
+#### When
+
+- When the test requires a Spring Test Context ( to autowire a bean / use of @MockBean ) along with JUnit 5's Jupiter programming model use @ExtendWith(SpringExtension.class). This will support Mockito annotations as well through TestExecutionListeners.
+
+- When the test uses Mockito and needs JUnit 5's Jupiter programming model support use @ExtendWith(MockitoExtension.class)
+
+- When you use Integration test - @SpringBootTest annotation- or any slice test -@xxxTest annotations- you don't need @ExtendWith(SpringExtension.class) annotation since mentioned annotations include it.
+
+Observation: I expect that a test with @ExtendWith(SpringExtension.class) faster than the same test with @SpringBootTest
 
 ## Spy && Spy Bean
 
