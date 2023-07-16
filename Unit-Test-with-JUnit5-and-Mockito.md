@@ -2,21 +2,31 @@
 
 "A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system."
 
+
+### When 
+
+It is performed early in the development process before the code is integrated and tested as a whole system.
+
+### Benefit
+
 If done correctly, unit tests can detect early flaws in code which may be more difficult to find in later testing stages.
 
+Unit tests are automated and are run each time the code is changed to ensure that new code does not break existing functionality.
+
+### 
 ## JUnit
 
 JUnit is a unit testing framework for Java programming language.
 
 ## JUnit5
 
-https://junit.org/junit5/docs/current/user-guide/#extensions
+https://junit.org/junit5/docs/current/user-guide/#overview-what-is-junit-5
 
 JUnit 5 is the next generation of JUnit. The goal is to create an up-to-date foundation for developer-side testing on the JVM. 
 
 The JUnit 5 version contains a number of exciting innovations, with the goal of supporting new features in Java 8 and above, as well as enabling many different styles of testing.
 
-https://www.baeldung.com/junit-5
+JUnit 5 requires Java 8 (or higher) at runtime.
 
 ### Module
 
@@ -65,8 +75,6 @@ The main purpose of using the Mockito framework is to simplify the development o
 A mock object is a dummy implementation for an interface or a class. It allows to define the output of certain method calls.
 
 @Mock is used for mock creation. - Mock dependencies for the class under test
-Excute test
-Assert
 
 Ex: ...
 
