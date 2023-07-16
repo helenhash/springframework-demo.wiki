@@ -2,6 +2,7 @@
 
 "A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system."
 
+![image](https://github.com/helenhash/springframework-demo/assets/6938931/37a5f860-c376-46c8-84e8-479ccac58842)
 
 ### When 
 
