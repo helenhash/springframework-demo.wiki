@@ -10,7 +10,7 @@ IntelliJ IDE or as a CLI tool (which is only available for the paid version).
 
 ## How
 
-Supports Java 8 & 11 – On Spring and [Spring Boot](https://www.softwaretestinghelp.com/spring-boot-interview-questions/)
+It supports standard Java 8, 11 and 17, Spring and Spring Boot.
 Supports Maven and Gradle based projects and Mockito for Mock framework
 Provides Integration with JaCoCo and SonarQube for measuring coverage
 
