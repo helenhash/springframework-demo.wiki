@@ -107,9 +107,9 @@ TodoRepository todoRepository;
 Allows you to use the Mockito framework to create and inject mocked objects into your JUnit 5 test classes.
 
 #### @Mock 
-
+ is used to declare/mock the references of the dependent beans, 
 #### @InjectMocks
-@Mock is used to declare/mock the references of the dependent beans, while @InjectMocks is used to mock the bean for which test is being created.
+ is used to mock the bean for which test is being created.
 
 https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
 
