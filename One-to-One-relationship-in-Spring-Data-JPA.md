@@ -3,7 +3,7 @@ In this page, I will show you how to implement one-to-one mapping (Demo with Cus
 
 **Source**
 
-https://github.com/giaule91/spring-boot-demo/tree/main/jpa-one-one
+https://github.com/helenhash/springframework-demo/tree/main/data-jpa-demo
 ```
 git clone https://github.com/giaule91/spring-boot-demo.git
 cd jpa-one-one
