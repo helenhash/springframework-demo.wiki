@@ -1,20 +1,39 @@
 ## Unit test
 
 "A unit test is a way of testing a unit - the smallest piece of code that can be logically isolated in a system."
+(function, module, component)
 
 ![image](https://github.com/helenhash/springframework-demo/assets/6938931/37a5f860-c376-46c8-84e8-479ccac58842)
 
 (Unit testing is a white box technique.)
+https://www.geeksforgeeks.org/levels-of-software-testing/
 
 ### When 
 
 It is performed early in the development process before the code is integrated and tested as a whole system.
+
+![image](https://github.com/user-attachments/assets/1b8dfb7b-5207-441d-bda8-f5274a1b2942)
+
+### Where Unit test in CI/CD Process
+
+![1613165004796](https://github.com/user-attachments/assets/fa1fa395-2adc-4f84-9ece-5d2e0888ac80)
+
 
 ### Benefit
 
 If done correctly, unit tests can detect early flaws in code which may be more difficult to find in later testing stages.
 
 Unit tests are automated and are run each time the code is changed to ensure that new code does not break existing functionality.
+
+Refactor code with confidence
+
+
+### Test Driven Development (TDD) (Test First Development)
+"Test-driven development (TDD) is a [method of coding](https://www.geeksforgeeks.org/how-to-approach-a-coding-problem/) in which you first write a test and it fails, then write the code to pass the test of development, and clean up the code."
+
+=> focus is on writing tests before writing the actual code for a feature.
+
+![image](https://github.com/user-attachments/assets/333bf157-ca09-42da-ac3b-7c717a444ff0)
 
 ### 
 ## JUnit
