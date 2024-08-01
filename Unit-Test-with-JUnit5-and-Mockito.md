@@ -99,6 +99,10 @@ https://www.geeksforgeeks.org/junit-5-assumptions/
 
 `org.junit.jupiter.api.Assertions`
 
+Test Parameter 
+
+https://www.baeldung.com/parameterized-tests-junit-5
+
 ## Mockito
 
 https://github.com/mockito/mockito
