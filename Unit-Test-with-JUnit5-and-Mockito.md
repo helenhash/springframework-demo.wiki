@@ -95,6 +95,8 @@ Assertions vs Assumptions
 
 https://howtodoinjava.com/junit5/junit-5-assertions-examples/
 
+https://www.geeksforgeeks.org/junit-5-assumptions/
+
 `org.junit.jupiter.api.Assertions`
 
 ## Mockito
