@@ -2,8 +2,7 @@
 
 For previous Spring boot version,
 
-```
- <!-- exclude junit 4 -->
+```xml
         <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
