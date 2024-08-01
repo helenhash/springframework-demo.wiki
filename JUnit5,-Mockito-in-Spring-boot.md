@@ -124,9 +124,10 @@ Observation: I expect that a test with @ExtendWith(SpringExtension.class) faster
 
 ### Setup a class test demo
 
-Setup data for testing (@BeforeAll, @BeforeEach)
-Define a test case (using @Test)
-Assertions: compare the output with expectation
+* Setup data for testing (@BeforeAll, @BeforeEach)
+* Define a test case (using @Test)
+* Assertions: compare the output with expectation
+
 Some useful annotations:
 
 @Test: mark as a test case
