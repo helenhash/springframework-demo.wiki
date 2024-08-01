@@ -76,6 +76,9 @@ JUnit Vintage supports running tests based on JUnit 3 and JUnit 4 on the JUnit 5
 * Define a test case (using @Test)
 * Assertions: compare the output with expectation
 
+![image](https://github.com/user-attachments/assets/594abed7-9e81-4bc2-b62e-684a9a63db8e)
+
+
 Some useful annotations:
 
 `@Test`: mark as a test case
@@ -87,6 +90,10 @@ Some useful annotations:
 `@AfterEach`
 
 `@AfterAll`
+
+Assertions vs Assumptions
+
+https://howtodoinjava.com/junit5/junit-5-assertions-examples/
 
 `org.junit.jupiter.api.Assertions`
 
