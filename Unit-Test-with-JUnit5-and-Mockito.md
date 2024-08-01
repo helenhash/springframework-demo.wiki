@@ -36,8 +36,8 @@ Refactor code with confidence
 ![image](https://github.com/user-attachments/assets/333bf157-ca09-42da-ac3b-7c717a444ff0)
 
 #### Advantage
-Increase quality of design
-Ensures that your application actually meets requirements defined for it.
+* Increase quality of design
+* Ensures that your application actually meets requirements defined for it.
 
 
 ### 
