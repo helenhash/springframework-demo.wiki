@@ -128,18 +128,11 @@ Observation: I expect that a test with @ExtendWith(SpringExtension.class) faster
 * Define a test case (using @Test)
 * Assertions: compare the output with expectation
 
-Some useful annotations:
+Some useful annotations/Class:
 
-@Test: mark as a test case
-
-@BeforeAll: the annotated method should be executed before all the @Test
-
-@BeforeEach: the annotated method should be executed before each @Test method
-
-@AfterEach
-
-@AfterAll
-
-org.junit.jupiter.api.Assertions
+* @Test: mark as a test case
+* @BeforeAll/@AfterAll: the annotated method should be executed before/after all the @Test
+* @BeforeEach/@AfterEach: the annotated method should be executed before/after each @Test method
+* org.junit.jupiter.api.Assertions
 
 https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
