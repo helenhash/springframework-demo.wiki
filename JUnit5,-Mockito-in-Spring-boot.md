@@ -122,7 +122,7 @@ https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
 
 Observation: I expect that a test with @ExtendWith(SpringExtension.class) faster than the same test with @SpringBootTest
 
-### Setup a class test demo
+### Setup a class test
 
 * Setup data for testing (@BeforeAll, @BeforeEach)
 * Define a test case (using @Test)
@@ -135,4 +135,16 @@ Some useful annotations/Class:
 * @BeforeEach/@AfterEach: the annotated method should be executed before/after each @Test method
 * org.junit.jupiter.api.Assertions
 
-https://www.baeldung.com/junit-before-beforeclass-beforeeach-beforeall
+#### Controller
+* 1st way: Using `@WebMvcTest` to mock (need not to start Tomcat server by using MockMvc
+* 2nd way: Using `@ExtendWith(SpringExtension.class)` and `MockHttpServletRequestBuilder`
+
+#### Service
+* Using `@SpringBootTest` for end to end testing
+* Using `@ExtendWith(SpringExtension.class)` and `@MockBean` for repository/dao layer
+* Using `@ExtendWith(MockitoExtension.class)`, `@InjectMock` for class under test and `@Mock` for mock class
+
+#### Repository
+
+
+
