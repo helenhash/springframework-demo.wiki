@@ -145,6 +145,16 @@ Some useful annotations/Class:
 * Using `@ExtendWith(MockitoExtension.class)`, `@InjectMock` for class under test and `@Mock` for mock class
 
 #### Repository
+* Using `@DataJpaTest` - not using embedded database 
 
+the scope of @DataJpaTest is limited to the JPA repository layer of the application. It doesn’t load the entire application context
+
+Each test method annotated with @DataJpaTest runs within a transactional boundary. => automatically rolled back at the end of the test.
+
+```java
+@ExtendWith(SpringExtension.class)
+@DataJpaTest
+@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
+```
 
 
