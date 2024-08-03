@@ -3,5 +3,5 @@
   - [JUnit5, Mockito in Spring boot](https://github.com/helenhash/springframework-demo/wiki/JUnit5,-Mockito-in-Spring-boot)
   - [Automated Unit Testing Tools - DiffBlue Review](https://github.com/helenhash/springframework-demo/wiki/Automated-Unit-Testing-Tools-%E2%80%90-DiffBlue-Review)
   - [Mock vs Spy](https://github.com/helenhash/springframework-demo/wiki/Mockito-%E2%80%90-Mock-vs-Spy)
-
+  - [Sonar & Unit test coverage report](https://github.com/helenhash/springframework-demo/wiki/SonarQube-&-Unit-Test-Coverage)
 - [Intro](https://github.com/helenhash/springframework-demo/wiki/Intro)
