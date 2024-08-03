@@ -149,12 +149,39 @@ Some useful annotations/Class:
 
 the scope of @DataJpaTest is limited to the JPA repository layer of the application. It doesn’t load the entire application context
 
-Each test method annotated with @DataJpaTest runs within a transactional boundary. => automatically rolled back at the end of the test.
-
 ```java
 @ExtendWith(SpringExtension.class)
 @DataJpaTest
 @AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
 ```
+`replace = AutoConfigureTestDatabase.Replace.NONE` means we are using same databasee with application.
+
+Moreover, each test method annotated with @DataJpaTest runs within a transactional boundary. => automatically rolled back at the end of the test.
+
+However, we can disable this transaction 
+
+```java
+@ExtendWith(SpringExtension.class)
+@DataJpaTest
+@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
+@Transactional(propagation = Propagation.NOT_SUPPORTED)
+public class ProductRepositoryTest {
+}
+``` 
+* Using test database (ex: h2) 
+
+By default DataJpaTest replaces your DataSource with an embedded database, so for this option, we will remove config - `@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)`, but we need config h2 database 
+
+```
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.driverClassName=org.h2.Driver
+spring.datasource.username=sa
+spring.datasource.password=password
+spring.jpa.database-platform=org.hibernate.dialect.H2Dialect
+spring.jpa.hibernate.ddl-auto=create-drop
+```
+
+For this case, the test database is separated with our application database. I prefer this option because we should not touch on real database and depend on evironment (qa, prod ...)
+
 
 
