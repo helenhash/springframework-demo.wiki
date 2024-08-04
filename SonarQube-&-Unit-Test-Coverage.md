@@ -7,16 +7,17 @@
 
 # SonarQube vs SonarLint vs SonarCloud
 
-**SonarQube ** is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
+**SonarQube** is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
 
 (on premis) -> on premise software vs cloud
 
 **SonarCloud**
+
 "SonarCloud is a cloud-based code analysis service designed to detect coding issues"
 
 https://docs.sonarsource.com/sonarcloud/
 
-**SonarLint **lives only in the IDE (IntelliJ, Eclipse and Visual Studio). Its purpose is to give instantaneous feedback as you type your code. For this, it concentrates on what code you are adding or updating.
+**SonarLint** lives only in the IDE (IntelliJ, Eclipse and Visual Studio). Its purpose is to give instantaneous feedback as you type your code. For this, it concentrates on what code you are adding or updating.
 
 SonarLint has a set of default parsing rules. SonarQube also, but allows create new rules and associate them to each language.
 
