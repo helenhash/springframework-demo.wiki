@@ -47,11 +47,10 @@ _Starting with Spring Boot 2.4, JUnit 5’s vintage engine has been removed from
 
 ### @SpringBootTest 
 
-The @SpringBootTest annotation is useful when we need to bootstrap the entire container.
+The `@SpringBootTest` annotation is useful when we need to bootstrap the entire container.
 
-The @SpringBootTest annotation tells Spring Boot to look for a main configuration class (one with @SpringBootApplication, for instance) and use that to start a Spring application context. 
-```
-@RunWith(SpringRunner.class)
+The `@SpringBootTest` annotation tells Spring Boot to look for a main configuration class (one with `@SpringBootApplication`, for instance) and use that to start a Spring application context. 
+```java
 @SpringBootTest(
   webEnvironment = SpringBootTest.WebEnvironment.MOCK,
   classes = Application.class)
@@ -63,40 +62,30 @@ This annotation is used to load complete application context for end to end inte
 --> Integration Tests
 
 ### @WebMvcTest
-Spring Boot hỗ trợ test Controller mà không cần khởi động Tomcat Server bằng annotation @WebMvcTest.
+Spring Boot support to test Controller without starting Tomcat Server by annotation `@WebMvcTest`.
 
-Tất nhiên là nếu không khởi động Server, thì phải có một phương thức khác giả lập =>  Mock.
+Ofcourse, if we do not start Tomcat, there an another method to mock =>  Mock.
 
 ### @ExtendWith
-
-https://www.concretepage.com/spring-5/extendwith-springextension-spring-test
-
-https://junit.org/junit5/docs/current/user-guide/#extensions
-
-https://www.baeldung.com/mockito-junit-5-extension
 
 The purpose of Junit 5 extensions is to extend the behavior of test classes or methods
 
 #### SpringExtension
 "SpringExtension integrates the Spring TestContext Framework into JUnit 5's Jupiter programming model."
 The SpringExtension acts as a glue between JUnit Jupiter and Spring Test
-```
+```java
 @ExtendWith(SpringExtension.class)
 @ContextConfiguration(classes = YourClass.class)
 ```
-@ContextConfiguration loads an ApplicationContext for Spring integration test. 
+`@ContextConfiguration` loads an ApplicationContext for Spring integration test. 
 
-@MockBean is a Spring test framework annotation and used along with @ExtendWith(SpringExtension.class)
-
-https://stackoverflow.com/questions/61433806/junit-5-with-spring-boot-when-to-use-extendwith-spring-or-mockito
+`@MockBean` is a Spring test framework annotation and used along with `@ExtendWith(SpringExtension.class)`
 
 #### @MockBean
 
-we don't need to know or care about how the persistence layer is implemented. 
+For example, we don't need to know or care about how the persistence layer is implemented. Bypass the call to the actual Repo
 
-bypass the call to the actual Repo
-
-```
+```java
 @MockBean
 TodoRepository todoRepository;
 ```
@@ -112,28 +101,28 @@ Allows you to use the Mockito framework to create and inject mocked objects into
 
 https://howtodoinjava.com/mockito/mockito-mock-injectmocks/
 
-#### When
+#### When we use
 
-- When the test requires a Spring Test Context ( to autowire a bean / use of @MockBean ) along with JUnit 5's Jupiter programming model use @ExtendWith(SpringExtension.class). This will support Mockito annotations as well through TestExecutionListeners.
+- When the test requires a Spring Test Context ( to autowire a bean / use of @MockBean ) along with JUnit 5's Jupiter programming model use `@ExtendWith(SpringExtension.class)`. This will support Mockito annotations as well through TestExecutionListeners.
 
-- When the test uses Mockito and needs JUnit 5's Jupiter programming model support use @ExtendWith(MockitoExtension.class)
+- When the test uses Mockito and needs JUnit 5's Jupiter programming model support use `@ExtendWith(MockitoExtension.class)`
 
-- When you use Integration test - @SpringBootTest annotation- or any slice test -@xxxTest annotations- you don't need @ExtendWith(SpringExtension.class) annotation since mentioned annotations include it.
+- When you use Integration test - `@SpringBootTest` annotation- or any slice test -@xxxTest annotations- you don't need `@ExtendWith(SpringExtension.class)` annotation since mentioned annotations include it.
 
-Observation: I expect that a test with @ExtendWith(SpringExtension.class) faster than the same test with @SpringBootTest
+**Observation**: I expect that a test with `@ExtendWith(SpringExtension.class)` faster than the same test with `@SpringBootTest`
 
 ### Setup a class test
 
-* Setup data for testing (@BeforeAll, @BeforeEach)
-* Define a test case (using @Test)
-* Assertions: compare the output with expectation
+* Setup data for testing (`@BeforeAll`, `@BeforeEach`)
+* Define a test case (using `@Test`)
+* `Assertions`: compare the output with expectation
 
 Some useful annotations/Class:
 
-* @Test: mark as a test case
-* @BeforeAll/@AfterAll: the annotated method should be executed before/after all the @Test
-* @BeforeEach/@AfterEach: the annotated method should be executed before/after each @Test method
-* org.junit.jupiter.api.Assertions
+* `@Test`: mark as a test case
+* `@BeforeAll/@AfterAll`: the annotated method should be executed before/after all the @Test
+* `@BeforeEach/@AfterEach`: the annotated method should be executed before/after each @Test method
+* `org.junit.jupiter.api.Assertions`
 
 #### Controller
 * 1st way: Using `@WebMvcTest` to mock (need not to start Tomcat server by using MockMvc
@@ -164,7 +153,7 @@ However, we can disable this transaction
 @ExtendWith(SpringExtension.class)
 @DataJpaTest
 @AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
-@Transactional(propagation = Propagation.NOT_SUPPORTED)
+@Transactional(propagation = Propagation.NOT_SUPPORTED) // turn off transaction in testing.
 public class ProductRepositoryTest {
 }
 ``` 
