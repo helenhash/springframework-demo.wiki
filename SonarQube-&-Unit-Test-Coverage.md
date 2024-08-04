@@ -72,6 +72,8 @@ Run sonar from your local and push result to SonarQube (based on project key and
 ```
 mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3
 ```
+More sonar properties 
+https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/analysis-parameters/
 
 # Code Coverage Report with SonarQube and JaCoCo
 
@@ -115,6 +117,11 @@ You can find test report detail in /target folder (/site/jacoco/index.html)
 Add report path in sonar command 
 
 `-Dsonar.coverage.jacoco.xmlReportPaths=/path/to/report`
+
+More properties
+
+https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/test-coverage/test-coverage-parameters/
+
 
 
 
