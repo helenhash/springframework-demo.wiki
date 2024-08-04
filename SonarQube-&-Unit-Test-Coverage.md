@@ -7,7 +7,7 @@
 
 # SonarQube vs SonarLint vs SonarCloud
 
-**SonarQube **is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
+**SonarQube ** is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
 
 (on premis) -> on premise software vs cloud
 
