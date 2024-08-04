@@ -33,7 +33,7 @@ Refactor code with confidence
 
 => focus is on writing tests before writing the actual code for a feature.
 
-![image](https://github.com/user-attachments/assets/333bf157-ca09-42da-ac3b-7c717a444ff0)
+![image](https://github.com/user-attachments/assets/45c0bd72-a364-435b-9e69-e423aafa8d02)
 
 #### Advantage
 * Increase quality of design
