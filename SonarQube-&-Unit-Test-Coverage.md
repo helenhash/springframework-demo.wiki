@@ -123,7 +123,13 @@ More properties
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/test-coverage/test-coverage-parameters/
 
 
+# Quality Profile
 
+* Built-in sonar profile 
+* Extending a quality profile
+You can create rule which inherit from built-in rule
+
+https://docs.sonarsource.com/sonarqube/latest/instance-administration/quality-profiles/
 
 
 
