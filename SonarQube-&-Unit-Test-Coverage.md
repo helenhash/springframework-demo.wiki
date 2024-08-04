@@ -1,8 +1,22 @@
-# SonarQube vs SonarLint
+# Problem
 
-SonarQube is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
+* Peer/Cross review cannot detect all code issues or convention
+* Improve code quality
+* Need a tool to scan code automatically
+* Need to analyzes source code, and provides reports for the code quality of your project
 
-SonarLint lives only in the IDE (IntelliJ, Eclipse and Visual Studio). Its purpose is to give instantaneous feedback as you type your code. For this, it concentrates on what code you are adding or updating.
+# SonarQube vs SonarLint vs SonarCloud
+
+**SonarQube **is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
+
+(on premis) -> on premise software vs cloud
+
+**SonarCloud**
+"SonarCloud is a cloud-based code analysis service designed to detect coding issues"
+
+https://docs.sonarsource.com/sonarcloud/
+
+**SonarLint **lives only in the IDE (IntelliJ, Eclipse and Visual Studio). Its purpose is to give instantaneous feedback as you type your code. For this, it concentrates on what code you are adding or updating.
 
 SonarLint has a set of default parsing rules. SonarQube also, but allows create new rules and associate them to each language.
 
@@ -17,26 +31,89 @@ Go to File > Settings > Plugins
 
 # Install SonarQube on local 
 
-* [Download](https://www.sonarqube.org/downloads/) the SonarQube Community Edition.
+* [Download](https://www.sonarqube.org/downloads/) the SonarQube **Community** Edition. 
 
-As a non-root user, unzip it, let's say in C:\sonarqube or /opt/sonarqube.
+As a non-root user, unzip it, let's say in C:\sonarqube 
 
 As a non-root user, start the SonarQube Server:
-
-On Windows, execute:
 
 C:\sonarqube\bin\windows-x86-xx\StartSonar.bat
 
 On other operating systems, as a non-root user execute:
 
-/opt/sonarqube/bin/[OS]/sonar.sh console
+`/opt/sonarqube/bin/[OS]/sonar.sh` console
 
+* SonarQube database: embedded H2 database is used by default. but in prod use, create external database (Oracle, PostgreSQL, SQL Server)
 * If your instance fails to start, check your [logs](https://docs.sonarqube.org/latest/setup/troubleshooting/) to find the cause.
 * Log in to http://localhost:9000/ with System Administrator credentials (login=admin, password=admin).
-* Demo: build sonar on gradle - gradle sonarqube
 
+For more details, go to
 
+https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/introduction/
 
+# Config Sonar with Spring boot 
+
+* Add plugin in Maven project
+```xml
+<plugin>
+	<groupId>org.sonarsource.scanner.maven</groupId>
+	<artifactId>sonar-maven-plugin</artifactId>
+	<version>3.4.0.905</version>
+</plugin>
+```
+
+* Generating Token in SonarQube
+![image](https://github.com/user-attachments/assets/52056aef-d59d-49a3-97c9-5e2e87a4ccd6)
+
+* Analyzing 
+Run sonar from your local and push result to SonarQube (based on project key and generated token)
+
+```
+mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3
+```
+
+# Code Coverage Report with SonarQube and JaCoCo
+
+* Add Jacoco Plugin
+
+```xml
+<plugin>
+	<groupId>org.jacoco</groupId>
+	<artifactId>jacoco-maven-plugin</artifactId>
+	<version>0.8.4</version>
+	<executions>
+		<execution>
+			<goals>
+				<goal>prepare-agent</goal>
+			</goals>
+		</execution>
+		<execution>
+			<id>report</id>
+			<phase>prepare-package</phase>
+			<goals>
+				<goal>report</goal>
+			</goals>
+		</execution>
+	</executions>
+</plugin>
+```
+* Run unit test (with `mvn package` no skip test)
+You can find test report detail in /target folder (/site/jacoco/index.html)
+
+* Push Coverage report to SonarQube
+
+-1st way: config directly in pom.xml - figure out path of jacoco report
+```xml
+<sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
+<sonar.dynamicAnalysis>reuseReports</sonar.dynamicAnalysis>
+<sonar.jacoco.reportPath>${project.basedir}/../target/jacoco.exec</sonar.jacoco.reportPath>
+<sonar.language>java</sonar.language>
+```
+
+-2nd way
+Add report path in sonar command 
+
+`-Dsonar.coverage.jacoco.xmlReportPaths=/path/to/report`
 
 
 
