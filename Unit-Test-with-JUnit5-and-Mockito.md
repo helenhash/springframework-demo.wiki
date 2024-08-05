@@ -8,7 +8,7 @@
 (Unit testing is a white box technique.)
 https://www.geeksforgeeks.org/levels-of-software-testing/
 
-### When 
+### When we write UT
 
 It is performed early in the development process before the code is integrated and tested as a whole system.
 
