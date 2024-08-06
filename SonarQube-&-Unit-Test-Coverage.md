@@ -118,7 +118,7 @@ Add report path in sonar command
 
 `-Dsonar.coverage.jacoco.xmlReportPaths=/path/to/report`
 
-**More Sonar properties for Coverage **
+**More Sonar properties for Coverage**
 
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/test-coverage/test-coverage-parameters/
 
