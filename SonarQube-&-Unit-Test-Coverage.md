@@ -32,17 +32,13 @@ Go to File > Settings > Plugins
 
 # Install SonarQube on local 
 
+## Install on machine
+
 * [Download](https://www.sonarqube.org/downloads/) the SonarQube **Community** Edition. 
 
-As a non-root user, unzip it, let's say in C:\sonarqube 
+unzip it, let's say in C:\sonarqube 
 
-As a non-root user, start the SonarQube Server:
-
-C:\sonarqube\bin\windows-x86-xx\StartSonar.bat
-
-On other operating systems, as a non-root user execute:
-
-`/opt/sonarqube/bin/[OS]/sonar.sh` console
+Run `StartSonar.bat`
 
 * SonarQube database: embedded H2 database is used by default. but in prod use, create external database (Oracle, PostgreSQL, SQL Server)
 * If your instance fails to start, check your [logs](https://docs.sonarqube.org/latest/setup/troubleshooting/) to find the cause.
@@ -51,6 +47,9 @@ On other operating systems, as a non-root user execute:
 For more details, go to
 
 https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/introduction/
+
+## Install via Docker 
+https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker/
 
 # Config Sonar with Spring boot 
 
@@ -69,7 +68,7 @@ https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-serv
 * Analyzing 
 Run sonar from your local and push result to SonarQube (based on project key and generated token)
 
-```
+```shell
 mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3
 ```
 More sonar properties 
@@ -81,23 +80,23 @@ https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/analysis-par
 
 ```xml
 <plugin>
-	<groupId>org.jacoco</groupId>
-	<artifactId>jacoco-maven-plugin</artifactId>
-	<version>0.8.4</version>
-	<executions>
-		<execution>
-			<goals>
-				<goal>prepare-agent</goal>
-			</goals>
-		</execution>
-		<execution>
-			<id>report</id>
-			<phase>prepare-package</phase>
-			<goals>
-				<goal>report</goal>
-			</goals>
-		</execution>
-	</executions>
+  <groupId>org.jacoco</groupId>
+  <artifactId>jacoco-maven-plugin</artifactId>
+  <version>0.8.4</version>
+  <executions>
+    <execution>
+      <goals>
+        <goal>prepare-agent</goal>
+      </goals>
+    </execution>
+    <execution>
+      <id>report</id>
+      <phase>prepare-package</phase>
+      <goals>
+        <goal>report</goal>
+      </goals>
+    </execution>
+  </executions>
 </plugin>
 ```
 * Run unit test (with `mvn package` no skip test)
@@ -105,7 +104,7 @@ You can find test report detail in /target folder (/site/jacoco/index.html)
 
 * Push Coverage report to SonarQube
 
--1st way: config directly in pom.xml - figure out path of jacoco report
+- 1st way: config directly in pom.xml - figure out path of jacoco report
 ```xml
 <sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
 <sonar.dynamicAnalysis>reuseReports</sonar.dynamicAnalysis>
@@ -113,12 +112,12 @@ You can find test report detail in /target folder (/site/jacoco/index.html)
 <sonar.language>java</sonar.language>
 ```
 
--2nd way
+- 2nd way
 Add report path in sonar command 
 
 `-Dsonar.coverage.jacoco.xmlReportPaths=/path/to/report`
 
-More properties
+**More properties**
 
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/test-coverage/test-coverage-parameters/
 
