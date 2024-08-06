@@ -28,7 +28,7 @@ SonarLint has a set of default parsing rules. SonarQube also, but allows create 
 To install this plugin in your IntelliJ IDE:
 Go to File > Settings > Plugins
 
-![image](https://github.com/user-attachments/assets/db149d33-a9d2-4ec6-8a04-4a1643a67b09)
+<img src="https://github.com/user-attachments/assets/db149d33-a9d2-4ec6-8a04-4a1643a67b09" width="600"/>
 
 # Install SonarQube on local 
 
