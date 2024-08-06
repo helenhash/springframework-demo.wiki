@@ -105,7 +105,7 @@ You can find test report detail in /target folder (/site/jacoco/index.html)
 
 * Push Coverage report to SonarQube
 
-** 1st way**: config directly in pom.xml - figure out path of jacoco report
+**1st way**: config directly in pom.xml - figure out path of jacoco report
 ```xml
 <sonar.java.coveragePlugin>jacoco</sonar.java.coveragePlugin>
 <sonar.dynamicAnalysis>reuseReports</sonar.dynamicAnalysis>
@@ -113,7 +113,7 @@ You can find test report detail in /target folder (/site/jacoco/index.html)
 <sonar.language>java</sonar.language>
 ```
 
-** 2nd way**
+**2nd way**
 Add report path in sonar command 
 
 `-Dsonar.coverage.jacoco.xmlReportPaths=/path/to/report`
