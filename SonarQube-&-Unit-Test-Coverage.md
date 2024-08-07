@@ -75,6 +75,10 @@ mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName=
 
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/analysis-parameters/
 
+# Code Coverage on Intelij
+
+https://www.jetbrains.com/help/idea/code-coverage.html#run_with_coverage
+
 # Code Coverage Report with SonarQube and JaCoCo
 
 * Add Jacoco Plugin
