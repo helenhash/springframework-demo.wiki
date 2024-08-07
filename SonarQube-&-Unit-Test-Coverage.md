@@ -134,5 +134,6 @@ https://docs.sonarsource.com/sonarqube/latest/instance-administration/quality-pr
 
 # Unit test Coverage with Lombok
 
+https://dev.to/derlin/exclude-lombok-generated-code-from-test-coverage-jacocosonarqube-4nh1
 
 
