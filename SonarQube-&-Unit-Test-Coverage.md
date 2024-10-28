@@ -74,9 +74,9 @@ mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName=
 
 * Branch Analyzing 
 
-```
+```shell
 mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3 -Dsonar.branch.name='develop'
-``
+```
 
 **More sonar properties**
 
