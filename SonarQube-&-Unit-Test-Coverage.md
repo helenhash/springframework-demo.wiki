@@ -5,9 +5,9 @@
 * Need a tool to scan code automatically
 * Need to analyzes source code, and provides reports for the code quality of your project
 
-### SonarQube vs SonarLint vs SonarCloud
+### SonarQube vs SonarCloud vs SonarLint
 
-**SonarQube** is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
+**SonarQube** is a central server that processes full analyses (triggered by the various SonarQube Scanners). For this, it analyzes all the source lines of your project on a regular basis.
 
 (on premis) -> on premise software vs cloud
 
@@ -23,35 +23,25 @@ SonarLint has a set of default parsing rules. SonarQube also, but allows create 
 
 ![image](https://github.com/user-attachments/assets/d332f908-e5dd-47af-adb4-b3faab46d183)
 
-### Install SonarLint intellij plugin
-
-To install this plugin in your IntelliJ IDE:
-Go to File > Settings > Plugins
-
-<img src="https://github.com/user-attachments/assets/db149d33-a9d2-4ec6-8a04-4a1643a67b09" width="600"/>
-
 ### Install SonarQube on local 
+
+Using SonarQube Community Edition
 
 #### Install on machine
 
-* [Download](https://www.sonarqube.org/downloads/) the SonarQube **Community** Edition. 
-
-unzip it, let's say in C:\sonarqube 
-
-Run `StartSonar.bat`
-
+* [Download](https://www.sonarqube.org/downloads/) the SonarQube **Community** Edition. unzip it, let's say in C:\sonarqube 
+* Run `StartSonar.bat`
 * SonarQube database: embedded H2 database is used by default. but in prod use, create external database (Oracle, PostgreSQL, SQL Server)
 * If your instance fails to start, check your [logs](https://docs.sonarqube.org/latest/setup/troubleshooting/) to find the cause.
 * Log in to http://localhost:9000/ with System Administrator credentials (login=admin, password=admin).
 
-For more details, go to
-
-https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/introduction/
+For more details, go to https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/introduction/
 
 #### Install via Docker 
+
 https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker/
 
-```
+```docker-compose
 version: '3'
 
 services:
@@ -74,19 +64,30 @@ volumes:
   sonarqube_logs:
   sonarqube_extensions:
 ```
+### Before continueing 
+
+* SonarScanner: command-line tool used to analyze source code -> send result to Sonar server
+* Notice about compatibility between the SonarScanner and SonarQube versions
+* SonarScanner for Maven 3.9.1 and newer: Compatible with Java 11 and later versions (up to Java 17 and beyond).
+* SonarQube 10.x: Analysis from Java 8 - 21 
+* SonarQube Server JDK: SonarQube 10.x requires Java 11 or Java 17
+
 ### Config Sonar with Spring boot 
 
 * Add plugin in Maven project
+
 ```xml
 <plugin>
 	<groupId>org.sonarsource.scanner.maven</groupId>
 	<artifactId>sonar-maven-plugin</artifactId>
-	<version>3.4.0.905</version>
+	<version>3.9.1</version>
 </plugin>
 ```
 
 * Generating Token in SonarQube
 ![image](https://github.com/user-attachments/assets/52056aef-d59d-49a3-97c9-5e2e87a4ccd6)
+
+* Create Sonar Project
 
 * Analyzing 
 Run sonar from your local and push result to SonarQube (based on project key and generated token)
@@ -103,9 +104,18 @@ mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName=
 mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3 -Dsonar.branch.name='develop'
 ```
 
+We can install plugin on Sonar for multibranch
+
 **More sonar properties**
 
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/analysis-parameters/
+
+### Install SonarLint intellij plugin
+
+To install this plugin in your IntelliJ IDE:
+Go to File > Settings > Plugins
+
+<img src="https://github.com/user-attachments/assets/db149d33-a9d2-4ec6-8a04-4a1643a67b09" width="600"/>
 
 ### Code Coverage on Intelij
 
