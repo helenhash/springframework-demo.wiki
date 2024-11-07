@@ -1,11 +1,11 @@
-# Problem
+### Problem
 
 * Peer/Cross review cannot detect all code issues or convention
 * Improve code quality
 * Need a tool to scan code automatically
 * Need to analyzes source code, and provides reports for the code quality of your project
 
-# SonarQube vs SonarLint vs SonarCloud
+### SonarQube vs SonarLint vs SonarCloud
 
 **SonarQube** is a central server that processes full analyses (triggered by the various SonarQube Scanners). Its purpose is to give a 360° vision of the quality of your code base. For this, it analyzes all the source lines of your project on a regular basis.
 
@@ -23,16 +23,16 @@ SonarLint has a set of default parsing rules. SonarQube also, but allows create 
 
 ![image](https://github.com/user-attachments/assets/d332f908-e5dd-47af-adb4-b3faab46d183)
 
-# Install SonarLint intellij plugin
+### Install SonarLint intellij plugin
 
 To install this plugin in your IntelliJ IDE:
 Go to File > Settings > Plugins
 
 <img src="https://github.com/user-attachments/assets/db149d33-a9d2-4ec6-8a04-4a1643a67b09" width="600"/>
 
-# Install SonarQube on local 
+### Install SonarQube on local 
 
-## Install on machine
+#### Install on machine
 
 * [Download](https://www.sonarqube.org/downloads/) the SonarQube **Community** Edition. 
 
@@ -48,7 +48,7 @@ For more details, go to
 
 https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/introduction/
 
-## Install via Docker 
+#### Install via Docker 
 https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/installing-sonarqube-from-docker/
 
 ```
@@ -74,7 +74,7 @@ volumes:
   sonarqube_logs:
   sonarqube_extensions:
 ```
-# Config Sonar with Spring boot 
+### Config Sonar with Spring boot 
 
 * Add plugin in Maven project
 ```xml
@@ -107,11 +107,11 @@ mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName=
 
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/analysis-parameters/
 
-# Code Coverage on Intelij
+### Code Coverage on Intelij
 
 https://www.jetbrains.com/help/idea/code-coverage.html#run_with_coverage
 
-# Code Coverage Report with SonarQube and JaCoCo
+### Code Coverage Report with SonarQube and JaCoCo
 
 * Add Jacoco Plugin
 
@@ -159,7 +159,7 @@ Add report path in sonar command
 https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/test-coverage/test-coverage-parameters/
 
 
-# Quality Profile
+### Quality Profile
 
 * Built-in sonar profile 
 * Extending a quality profile
@@ -168,7 +168,7 @@ You can create rule which inherit from built-in rule
 
 https://docs.sonarsource.com/sonarqube/latest/instance-administration/quality-profiles/
 
-# Unit test Coverage with Lombok
+### Unit test Coverage with Lombok
 
 https://dev.to/derlin/exclude-lombok-generated-code-from-test-coverage-jacocosonarqube-4nh1
 
