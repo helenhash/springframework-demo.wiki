@@ -11,9 +11,7 @@
 
 (on premis) -> on premise software vs cloud
 
-**SonarCloud**
-
-"SonarCloud is a cloud-based code analysis service designed to detect coding issues"
+**SonarCloud** "is a cloud-based code analysis service designed to detect coding issues"
 
 https://docs.sonarsource.com/sonarcloud/
 
