@@ -102,6 +102,8 @@ mvn clean verify sonar:sonar
 
 (Branch analysis is available starting in Developer Edition)
 
+https://docs.sonarsource.com/sonarqube/latest/analyzing-source-code/branch-analysis/setting-up-the-branch-analysis/
+
 ```shell
 mvn clean verify sonar:sonar 
 -Dsonar.projectKey=Spring-Demo 
@@ -111,9 +113,19 @@ mvn clean verify sonar:sonar
 -Dsonar.branch.name='develop'
 ```
 
-We can install plugin on Sonar for multibranch
+We can install plugin on SonarQube Community edition
 
 https://github.com/mc1arke/sonarqube-community-branch-plugin
+
+Dowload jar file
+
+Add plugin in docker
+
+`docker cp D:/Tech/sonar/plugins/sonarqube-community-branch-plugin-1.21.0.jar sonarqube:/opt/sonarqube/extensions/plugins/`
+
+Or Mount volumn
+
+`docker run -d --name sonarqube -p 59000:9000 -v D:/Tech/sonar/plugins:/opt/sonarqube/extensions/plugins sonarqube:latest`
 
 **More sonar properties**
 
