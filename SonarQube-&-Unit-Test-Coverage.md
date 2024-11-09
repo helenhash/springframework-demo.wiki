@@ -91,7 +91,11 @@ volumes:
 Run sonar from your local and push result to SonarQube (based on project key and generated token)
 
 ```shell
-mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3
+mvn clean verify sonar:sonar 
+-Dsonar.projectKey=Spring-Demo 
+-Dsonar.projectName='Spring Demo' 
+-Dsonar.host.url=http://localhost:9000 
+-Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3
 ```
 
 * Branch Analyzing 
@@ -99,10 +103,17 @@ mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName=
 (Branch analysis is available starting in Developer Edition)
 
 ```shell
-mvn clean verify sonar:sonar -Dsonar.projectKey=Spring-Demo -Dsonar.projectName='Spring Demo' -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3 -Dsonar.branch.name='develop'
+mvn clean verify sonar:sonar 
+-Dsonar.projectKey=Spring-Demo 
+-Dsonar.projectName='Spring Demo' 
+-Dsonar.host.url=http://localhost:9000 
+-Dsonar.token=sqa_84c9c5355e5434f69545c61057b5eab328f289a3 
+-Dsonar.branch.name='develop'
 ```
 
 We can install plugin on Sonar for multibranch
+
+https://github.com/mc1arke/sonarqube-community-branch-plugin
 
 **More sonar properties**
 
